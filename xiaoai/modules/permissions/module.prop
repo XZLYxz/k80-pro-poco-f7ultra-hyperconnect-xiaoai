@@ -1,0 +1,6 @@
+id=xiaoai_signature_permissions
+name=XiaoAi signature permissions (OS4 local)
+version=1.5
+versionCode=6
+author=Local device configuration
+description=miro OS4.0.3.0.XOMMIXM only. Scoped allowlist for activity observer, media control, secure settings status-bar control and the system panel service and trusted internal windows of the platform-signed XiaoAi app. No NFC, region or default assistant changes.

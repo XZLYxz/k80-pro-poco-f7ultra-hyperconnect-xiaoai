@@ -1,0 +1,17 @@
+/build/
+__pycache__/
+*.pyc
+*.apk
+*.apk.idsig
+*.dex
+*.jar
+*.ko
+*.so
+*.o
+*.zip
+*.img
+*.log
+*.p12
+*.jks
+*.keystore
+*signing-pass*

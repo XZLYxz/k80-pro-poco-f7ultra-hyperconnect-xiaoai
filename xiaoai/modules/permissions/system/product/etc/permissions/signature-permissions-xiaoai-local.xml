@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<permissions>
+  <signature-permissions package="com.miui.voiceassist">
+    <permission name="android.permission.SET_ACTIVITY_WATCHER" />
+    <permission name="android.permission.MEDIA_CONTENT_CONTROL" />
+    <permission name="android.permission.WRITE_SECURE_SETTINGS" />
+    <permission name="android.permission.STATUS_BAR" />
+    <permission name="android.permission.STATUS_BAR_SERVICE" />
+    <permission name="android.permission.INTERNAL_SYSTEM_WINDOW" />
+  </signature-permissions>
+</permissions>
